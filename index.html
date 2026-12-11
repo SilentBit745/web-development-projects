@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Projects</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080b14;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #22283a;
+        }
+
+        header h2 { color: #8b9cff; }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover { color: #8b9cff; }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 80px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span { color: #8b9cff; }
+
+        .hero p {
+            color: #aab0c0;
+            max-width: 600px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        .projects { padding: 40px 8% 90px; }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .card {
+            background: #111727;
+            border: 1px solid #252e45;
+            border-radius: 16px;
+            padding: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #8b9cff;
+        }
+
+        .number {
+            color: #8b9cff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #aab0c0;
+            margin-bottom: 25px;
+        }
+
+        .tag {
+            display: inline-block;
+            color: #aebaff;
+            background: #202943;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7185ff;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover { background: #5269f5; }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #22283a;
+            color: #9299aa;
+        }
+
+        footer a {
+            color: #8b9cff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a { margin: 0 8px; }
+
+            .hero { padding: 70px 20px; }
+
+            .project-grid { grid-template-columns: 1fr; }
+
+            .projects {
+                padding-left: 6%;
+                padding-right: 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Web Projects.</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="https://github.com/SilentBit745" target="_blank">GitHub</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Building the <span>Digital Future.</span></h1>
+        <p>
+            Welcome to my web development projects.
+            Explore creative designs, interactive 3D experiences,
+            animations and modern websites.
+        </p>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="card">
+                <div class="number">PROJECT 01</div>
+                <h3>Build in 3D</h3>
+                <p>An interactive 3D web experience with modern visuals and animations.</p>
+                <span class="tag">Three.js · JavaScript</span><br>
+                <a class="btn" href="Build%20in%203D/index.html">View Project →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 02</div>
+                <h3>Cyborg Landing Page</h3>
+                <p>A futuristic landing page with a modern design.</p>
+                <span class="tag">HTML · CSS · JavaScript</span><br>
+                <a class="btn" href="cyborg-landing-page/index.html">View Project →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 03</div>
+                <h3>Ideate Landing Page</h3>
+                <p>A creative landing page with a clean modern layout.</p>
+                <span class="tag">HTML · CSS · JavaScript</span><br>
+                <a class="btn" href="ideate-landing-page/index.html">View Project →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 04</div>
+                <h3>Interactive Parallax</h3>
+                <p>A space-themed website with interactive scrolling effects.</p>
+                <span class="tag">HTML · CSS · JavaScript</span><br>
+                <a class="btn" href="interactive-parallax-page/index.html">View Project →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed and built with HTML, CSS and JavaScript.</p>
+        <p>© 2026 · <a href="https://github.com/SilentBit745">SilentBit745</a></p>
+    </footer>
+
+</body>
+</html>
