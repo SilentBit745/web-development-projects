@@ -1,7 +1,17 @@
+# Web Development Projects
 
-# Web Development
+A collection of modern websites and interactive web experiences.
 
-A collection of web experiences exploring modern design, interactive visuals, animations, and responsive layouts.
+## Live Website
+
+[Visit My Portfolio](https://silentbit745.github.io/web-development-projects/)
+
+## Projects
+
+1. **[Build in 3D](https://silentbit745.github.io/web-development-projects/Build%20in%203D/)** – Interactive 3D website.
+2. **[Cyborg Landing Page](https://silentbit745.github.io/web-development-projects/cyborg-landing-page/)** – Futuristic landing page.
+3. **[Ideate Landing Page](https://silentbit745.github.io/web-development-projects/ideate-landing-page/)** – Modern landing page.
+4. **[Interactive Parallax](https://silentbit745.github.io/web-development-projects/interactive-parallax-page/)** – Space-themed website with scrolling effects.
 
 ## Technologies
 
@@ -9,12 +19,4 @@ A collection of web experiences exploring modern design, interactive visuals, an
 - CSS
 - JavaScript
 - Three.js
-
-## Highlights
-
-- Futuristic visual designs
-- Interactive 3D graphics
-- Smooth scrolling effects
-- Responsive layouts
-- Modern animations
 
